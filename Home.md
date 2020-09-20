@@ -3,9 +3,9 @@
 Я реккомендую выполнять задания в Google Colab, так как он снимает требования к железу и необходимость настраивать рабочую среду. Но, при желании, вы можете выполнять задания на своем компьютере (помните, что для заданий примерно с середины семестра тогда вам понадобится видеокарта).
 
 * [Настройка Google Colab](https://github.com/yordwynn/cv-classes/wiki#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-google-colab)
-  * Подключение
-  * Примечание (очень важное!)
-  * Использование GPU
+  * [Подключение](https://github.com/yordwynn/cv-classes/wiki#%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
+  * [Примечание (очень важное!)](https://github.com/yordwynn/cv-classes/wiki#%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5)
+  * [Использование GPU](https://github.com/yordwynn/cv-classes/wiki#%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-gpu)
 * Настройка локальной среды
   * Виртуальная среда Anaconda
   * Виртуальная среда Python
